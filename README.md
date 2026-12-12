@@ -42,7 +42,8 @@ Sistema web de reserva de salas desenvolvido durante o curso técnico, em Python
 
 ## Contato
 
-O melhor canal para falar comigo é o [LinkedIn](https://br.linkedin.com/in/mateuzleite).
+- LinkedIn: [Mateus Leite](https://br.linkedin.com/in/mateuzleite)
+- E-mail: [mateuzl.dev02@outlook.com](mailto:mateuzl.dev02@outlook.com)
 
 ## Linguagens mais utilizadas
 
