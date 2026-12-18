@@ -18,7 +18,7 @@ Sou **Mateus Leite**, de **Corumbá-MS**, estudante de **Técnico em Desenvolvim
 
 - 📚 Venho praticando lógica de programação, POO em Python, HTML, CSS, JavaScript básico e MySQL.
 - 🧩 Também estudo Git/GitHub, Pacote Office (básico/intermediário) e inglês básico.
-- 🏅 Na classificação **preliminar** do concurso ACI do IBGE/IBFC para Corumbá-MS, divulgada em 11/12/2026, fiquei em **3º lugar** (resultado ainda preliminar).
+- 🏅 Na classificação **final** do concurso ACI do IBGE/IBFC para Corumbá-MS, publicada em 18/12/2026, fiquei em **3º lugar** (resultado final).
 
 ## 🚀 O que estou construindo
 
